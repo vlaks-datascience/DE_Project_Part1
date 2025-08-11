@@ -1,0 +1,12 @@
+﻿Account Name,Product Name,Commitment Type,Subscription Start,Subscription End,Cancel Date,Discount (%),Monthly Price
+RevenueBase,Data Studio,3 Years,3/15/22,3/15/25,,5,750
+RevenueBase,Custom Scraping,1 Year,4/1/23,4/1/24,,5,1000
+RevenueBase,CRM Integration,No Commitment (Pay as you go),4/1/23,/,,5,1789
+ABC,Data Studio,1 Year,2/15/23,2/15/24,,0,750
+ABC,Custom Scraping,1 Year,2/15/23,2/15/24,,0,1000
+DEF,Data Studio,No Commitment (Pay as you go),2/15/23,/,,0,750
+DEF,Custom Scraping,No Commitment (Pay as you go),2/17/23,/,,0,1000
+DEF,CRM Integration,No Commitment (Pay as you go),5/17/23,/,,0,1789
+HIJ,Data Studio,3 Years,1/1/23,1/1/26,,0,750
+HIJ,Custom Scraping,3 Years,1/1/23,1/1/26,9/10/23,7,1000
+HIJ,CRM Integration,3 Years,1/1/23,1/1/26,,0,1789
